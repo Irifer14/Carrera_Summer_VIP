@@ -31,7 +31,7 @@ const TH = { c1:'#FFF6D6', c2:'#E0A726', glow:'rgba(247,193,92,0.55)', soft:'rgb
 const CHROME = 'linear-gradient(180deg,#EAF9FF 0%,#8FDCFF 32%,#2277DD 60%,#0B3FA8 76%,#6CC4FF 100%)';
 const MED = [ ['#FFE9B8','#C9861A','#3A2400'], ['#E7EEF5','#AEBEC9','#26333C'] ];
 const REGLA = CFG.ultima
-  ? 'Última semana: el premio se entrega sí o sí. Si el ganador no está, el CAC lo contacta y tiene 7 días para usarlo.'
+  ? 'Sorteo presencial.'
   : 'El ganador tiene que estar presente al cierre; si no está, su premio se suma a los de la semana siguiente.';
 const GRID = CFG.multi ? '50px minmax(0,1fr) 150px 90px 130px 190px' : '50px minmax(0,1fr) 90px 130px 190px';
 
@@ -126,7 +126,7 @@ function build(){
             + '<div style="font-family:Montserrat,sans-serif;font-weight:900;font-size:82px;line-height:.95;letter-spacing:2px;background:'+GOLD+';-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 rgba(110,60,0,.6)) drop-shadow(0 10px 24px rgba(0,0,0,.5));">SUMMER VIP</div>'
           + '</div>'
           + '<div style="margin-top:12px;display:inline-flex;align-items:center;gap:10px;background:rgba(9,16,70,.85);border:2px solid rgba(247,193,92,.75);border-radius:999px;padding:8px 24px;font-family:Montserrat,sans-serif;font-weight:800;font-size:19px;letter-spacing:1.5px;color:#FFE16B;box-shadow:0 0 22px rgba(247,193,92,.25);">SEMANA '+CFG.rangoTxt.toUpperCase()+' · CIERRE '+CFG.diaTxt.toUpperCase()+' 20 HS</div>'
-          + '<div style="margin-top:9px;font-size:19px;font-weight:600;color:#FFD98A;">Sumá puntos con tu tarjeta Club Joker · solo slots de '+CFG.sectores+' · se actualiza automáticamente</div>'
+          + '<div style="margin-top:9px;font-size:19px;font-weight:600;color:#FFD98A;">Sumá puntos con tu tarjeta Club Joker en '+CFG.sectores+' · se actualiza automáticamente</div>'
           + '<div style="margin-top:3px;font-size:17px;font-weight:500;color:#A9BCEA;">'+REGLA+'</div>'
         + '</div>'
         + '<div style="background:linear-gradient(160deg,rgba(12,20,74,.88),rgba(6,5,36,.65));border:1px solid rgba(247,193,92,.55);box-shadow:0 8px 22px rgba(0,0,0,.4);border-radius:18px;padding:13px 30px;min-width:280px;text-align:center;">'
@@ -198,7 +198,7 @@ function nextOverlay(){
     + '<div style="display:flex;justify-content:center;gap:22px;margin-bottom:26px;">'+box('cdD','DÍAS')+box('cdH','HORAS')+box('cdM','MINUTOS')+'</div>'
     + '<div style="font-family:Montserrat,sans-serif;font-weight:800;font-size:20px;letter-spacing:4px;color:#FFD36B;margin-bottom:14px;">PREMIOS DE LA SEMANA · '+CFG.label+'</div>'
     + '<div style="display:flex;gap:20px;text-align:left;">'+cards+'</div>'
-    + '<div style="margin-top:20px;font-size:17px;color:#8FA6DC;line-height:1.5;">'+(CFG.tipoPremio ? 'Premios '+CFG.tipoPremio.toLowerCase()+'. ' : '')+'Suman los puntos jugados en slots con la tarjeta conectada en '+CFG.sectores+', '+CFG.rangoTxt+' (corte a las 20:00 hs).<br>'+REGLA+'</div></div>';
+    + '<div style="margin-top:20px;font-size:17px;color:#8FA6DC;line-height:1.5;">'+(CFG.tipoPremio ? 'Premios '+CFG.tipoPremio.toLowerCase()+'. ' : '')+'Suman los puntos jugados con la tarjeta conectada en '+CFG.sectores+', '+CFG.rangoTxt+' (corte a las 20:00 hs).<br>'+REGLA+'</div></div>';
   document.getElementById('mockup').appendChild(ov);
 }
 function nextTick(){
