@@ -87,7 +87,7 @@ function build(){
         + '<div>'
           + '<div style="font-family:Montserrat,sans-serif;font-weight:900;font-size:86px;line-height:.95;letter-spacing:2px;white-space:nowrap;background:'+GOLD+';-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 rgba(110,60,0,.55)) drop-shadow(0 10px 24px rgba(0,0,0,.45));">CARRERA SUMMER VIP</div>'
           + '<div style="margin-top:10px;font-size:20px;font-weight:500;color:#C9B3E8;">Semana '+CFG.rangoTxt+' · cierra el '+CFG.fechaTxt+' a las 20:00 hs</div>'
-          + '<div style="margin-top:4px;font-size:19px;font-weight:600;color:#FFD98A;">Puntos jugados con la tarjeta conectada en '+CFG.sectores+' · se actualiza automáticamente</div>'
+          + '<div style="margin-top:4px;font-size:19px;font-weight:600;color:#FFD98A;">Puntos jugados en slots con la tarjeta conectada en '+CFG.sectores+' · se actualiza automáticamente</div>'
         + '</div>'
         + '<div style="background:linear-gradient(160deg,rgba(35,10,62,.85),rgba(20,4,40,.6));border:1px solid rgba(247,193,92,.55);box-shadow:0 8px 22px rgba(0,0,0,.4);border-radius:18px;padding:13px 30px;min-width:280px;text-align:center;">'
           + '<div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;color:#FFC98A;">'+label+'</div>'
@@ -158,7 +158,7 @@ function nextOverlay(){
     + '<div style="display:flex;justify-content:center;gap:22px;margin-bottom:26px;">'+box('cdD','DÍAS')+box('cdH','HORAS')+box('cdM','MINUTOS')+'</div>'
     + '<div style="font-family:Montserrat,sans-serif;font-weight:800;font-size:20px;letter-spacing:4px;color:#F2D38A;margin-bottom:14px;">PREMIOS DE LA SEMANA · '+CFG.label+'</div>'
     + '<div style="display:flex;gap:20px;text-align:left;">'+cards+'</div>'
-    + '<div style="margin-top:20px;font-size:17px;color:#B79FE0;line-height:1.5;">'+(CFG.tipoPremio ? 'Premios '+CFG.tipoPremio.toLowerCase()+'. ' : '')+'Suman los puntos jugados con la tarjeta conectada en '+CFG.sectores+', '+CFG.rangoTxt+' (corte a las 20:00 hs).</div></div>';
+    + '<div style="margin-top:20px;font-size:17px;color:#B79FE0;line-height:1.5;">'+(CFG.tipoPremio ? 'Premios '+CFG.tipoPremio.toLowerCase()+'. ' : '')+'Suman los puntos jugados en slots con la tarjeta conectada en '+CFG.sectores+', '+CFG.rangoTxt+' (corte a las 20:00 hs).</div></div>';
   document.getElementById('mockup').appendChild(ov);
 }
 function nextTick(){
